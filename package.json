@@ -1,0 +1,63 @@
+{
+  "name": "wallet-fingerprint-detector",
+  "version": "1.0.0",
+  "description": "EVM wallet fingerprinting and behavior classification CLI for Ethereum and Base",
+  "main": "dist/index.js",
+  "bin": {
+    "fingerprint": "dist/index.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/index.js",
+    "dev": "ts-node src/index.ts",
+    "analyze": "ts-node src/index.ts analyze",
+    "typecheck": "tsc --noEmit",
+    "prepublishOnly": "npm run build"
+  },
+  "files": [
+    "dist/",
+    "README.md",
+    "LICENSE",
+    ".env.example"
+  ],
+  "keywords": [
+    "ethereum",
+    "base",
+    "evm",
+    "wallet",
+    "fingerprint",
+    "osint",
+    "blockchain",
+    "on-chain",
+    "mev",
+    "defi",
+    "cli"
+  ],
+  "author": "",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/BaileyOnBlockchain/Wallet-Fingerprint-Detector.git"
+  },
+  "homepage": "https://github.com/BaileyOnBlockchain/Wallet-Fingerprint-Detector#readme",
+  "bugs": {
+    "url": "https://github.com/BaileyOnBlockchain/Wallet-Fingerprint-Detector/issues"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "dependencies": {
+    "axios": "^1.7.2",
+    "chalk": "^5.3.0",
+    "cli-table3": "^0.6.5",
+    "commander": "^12.1.0",
+    "dotenv": "^16.4.5",
+    "ethers": "^6.13.2",
+    "ora": "^8.1.0"
+  },
+  "devDependencies": {
+    "@types/node": "^20.14.9",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.5.3"
+  }
+}
