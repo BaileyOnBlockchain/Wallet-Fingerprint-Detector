@@ -3,7 +3,6 @@
 > Classify EVM wallets by on-chain behavior — bots, whales, devs, rug pullers, and degens — in a single terminal command.
 
 [![CI](https://github.com/BaileyOnBlockchain/Wallet-Fingerprint-Detector/actions/workflows/ci.yml/badge.svg)](https://github.com/BaileyOnBlockchain/Wallet-Fingerprint-Detector/actions/workflows/ci.yml)
-[![npm version](https://img.shields.io/npm/v/wallet-fingerprint-detector)](https://www.npmjs.com/package/wallet-fingerprint-detector)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 ![Node.js](https://img.shields.io/badge/node-%3E%3D18-brightgreen)
 ![Ethereum](https://img.shields.io/badge/chain-Ethereum-627EEA?logo=ethereum&logoColor=white)
